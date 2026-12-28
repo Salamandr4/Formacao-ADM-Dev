@@ -2,4 +2,4 @@
 
 User Function Teste()
     // Implementação da função
-    return "Olá, esta é a função nomeFuncao!"
+    return "Olá, esta é a função Teste!"
